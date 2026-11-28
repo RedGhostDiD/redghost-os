@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "redghost-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "did-shop-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/Red/Desktop/DID-Shop/web", "run", "dev", "--", "-p", "3200"],
+      "port": 3200
+    },
+    {
+      "name": "did-shop-3000",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/Red/Desktop/DID-Shop/web", "run", "dev", "--", "-p", "3000"],
+      "port": 3000
+    },
+    {
+      "name": "tunel-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/Red/Desktop/tunel-bn", "run", "dev", "--", "-p", "3100"],
+      "port": 3100
+    }
+  ]
+}

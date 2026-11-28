@@ -26,6 +26,16 @@
       "kind": "Branding + business website",
       "summary": "Case study for a fictional barbershop in Tepic: three logo proposals, a brand manual, wireframes and a 5-section site with bookings that never double-book plus a schedule panel.",
       "status": "Live"
+    },
+    "ghost-metrics": {
+      "kind": "SaaS + dashboard",
+      "summary": "Case study for a fictional analytics platform for small businesses: brand, wireframes, a multi-tenant architecture with RLS and a dashboard where every metric is calculated from recorded sales, with roles, plans, CSV import and PDF reports.",
+      "status": "Live"
+    },
+    "mariscos-el-ancla": {
+      "kind": "Restaurant website + bookings",
+      "summary": "Case study for a fictional seafood restaurant in Tepic: brand, a 7-section site with the real menu, slot-based bookings with capacity limits and a panel where the front desk confirms tables and the restaurant edits prices, photos and sold-out dishes.",
+      "status": "Live"
     }
   },
   "packages": [

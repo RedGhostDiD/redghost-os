@@ -46,6 +46,48 @@
       "image": "/portafolio/black-crown.png"
     },
     {
+      "slug": "ghost-metrics",
+      "name": "GhostMetrics",
+      "kind": "SaaS + dashboard",
+      "summary": "Caso de estudio de una plataforma ficticia de analítica para PyMEs: marca, wireframes, arquitectura multiempresa con RLS y un panel donde cada indicador se calcula de ventas registradas, con roles, planes, importación CSV y reportes en PDF.",
+      "highlights": [
+        "Ingresos, comparación de periodos y gráficas calculados de los registros",
+        "Datos aislados por negocio y permisos por rol",
+        "Importación CSV y reportes en CSV y PDF"
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Recharts",
+        "Zod"
+      ],
+      "url": "/portafolio/ghost-metrics/caso",
+      "status": "En línea",
+      "demo": true,
+      "image": "/portafolio/ghost-metrics.png"
+    },
+    {
+      "slug": "mariscos-el-ancla",
+      "name": "Mariscos El Ancla",
+      "kind": "Sitio para restaurante + reservaciones",
+      "summary": "Caso de estudio de un restaurante de mariscos ficticio en Tepic: marca, sitio de 7 secciones con la carta real, reservaciones por turnos con cupo y un panel donde recepción confirma mesas y el restaurante edita precios, fotos y platillos agotados.",
+      "highlights": [
+        "Reservación en 4 pasos con folio y estado en vivo",
+        "Recepción: confirmar, rechazar, llegó o no llegó",
+        "Menú editable que actualiza la carta pública al instante"
+      ],
+      "stack": [
+        "Next.js",
+        "React 19",
+        "TypeScript",
+        "SEO local"
+      ],
+      "url": "/portafolio/mariscos-el-ancla/caso",
+      "status": "En línea",
+      "demo": true,
+      "image": "/portafolio/mariscos-el-ancla.png"
+    },
+    {
       "slug": "redghost-os",
       "name": "RedGhost.OS",
       "kind": "Sitio de marca",
