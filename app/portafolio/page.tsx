@@ -143,7 +143,11 @@ export default function PortafolioPage() {
               </div>
             );
             return (
-              <article key={p.slug} className={`pf-work pf-work-${i + 1}`}>
+              <article
+                key={p.slug}
+                className="pf-work"
+                style={{ "--c": [1, 3, 2][i % 3], "--r": Math.floor(i / 3) * 2 + (i % 3 === 2 ? 2 : 1) } as React.CSSProperties}
+              >
                 <h3 className="pf-work-name">{p.name}</h3>
                 <p className="pf-mono pf-dim pf-work-sum"><T es={p.summary} en={en?.summary ?? p.summary} /></p>
                 <p className="pf-mono pf-work-kind">
@@ -152,6 +156,7 @@ export default function PortafolioPage() {
                     · <T es={p.status.toUpperCase()} en={(en?.status ?? p.status).toUpperCase()} />
                   </span>
                   {p.demo && <span className="pf-demo">DEMO</span>}
+                  {p.collab && <span className="pf-demo"><T es="COLABORACIÓN" en="COLLABORATION" /></span>}
                 </p>
                 {live ? (
                   <a

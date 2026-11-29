@@ -12,6 +12,8 @@ export interface PortfolioProject {
   status: string;
   /** Concept project, not a real client: shows a DEMO tag next to the status. */
   demo?: boolean;
+  /** Built with a team, not 100% mine: shows a COLABORACIÓN tag instead. */
+  collab?: boolean;
   image: string;
 }
 

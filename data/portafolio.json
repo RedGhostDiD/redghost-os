@@ -19,7 +19,7 @@
         "Supabase",
         "OAuth"
       ],
-      "url": "https://redghost.shop",
+      "url": "https://redghost.store",
       "status": "En línea",
       "demo": true,
       "image": "/portafolio/did-shop.png"
@@ -88,6 +88,27 @@
       "image": "/portafolio/mariscos-el-ancla.png"
     },
     {
+      "slug": "ghostbooking",
+      "name": "GhostBooking",
+      "kind": "SaaS de reservaciones",
+      "summary": "Caso de estudio de un SaaS ficticio de reservaciones para varios negocios: marca, motor de disponibilidad sin empalmes, aislamiento por negocio con RLS, seis roles, cuatro planes, páginas públicas de reserva y un panel con calendario y recepción.",
+      "highlights": [
+        "Solo ofrece horarios donde el servicio cabe completo",
+        "Reserva por empleado o por mesa, sin cuenta y en un minuto",
+        "Panel con calendario, recepción, clientes y permisos por rol"
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Recharts"
+      ],
+      "url": "/portafolio/ghostbooking/caso",
+      "status": "En línea",
+      "demo": true,
+      "image": "/portafolio/ghostbooking.png"
+    },
+    {
       "slug": "redghost-os",
       "name": "RedGhost.OS",
       "kind": "Sitio de marca",
@@ -145,6 +166,27 @@
       "status": "En línea",
       "demo": true,
       "image": "/portafolio/monster-burger.png"
+    },
+    {
+      "slug": "museo-casa-amado-nervo",
+      "name": "Museo Casa Amado Nervo",
+      "kind": "Guía cultural bilingüe",
+      "summary": "Proyecto en equipo: guía cultural independiente sobre la casa natal del poeta en Tepic, con 30 páginas en español e inglés, las cuatro salas, línea del tiempo, obras con fragmentos de poemas, galería, recorrido en video y cómo planear la visita.",
+      "highlights": [
+        "Sitio estático bilingüe ES/EN, sin servidor ni instalación",
+        "Recorrido en video, quiz y pasaporte de salas",
+        "Trabajo colaborativo con el equipo del proyecto"
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "i18n"
+      ],
+      "url": "/portafolio/museo-casa-amado-nervo/index.html",
+      "status": "En línea",
+      "collab": true,
+      "image": "/portafolio/museo-casa-amado-nervo.png"
     }
   ],
   "packages": [

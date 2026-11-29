@@ -36,6 +36,16 @@
       "kind": "Restaurant website + bookings",
       "summary": "Case study for a fictional seafood restaurant in Tepic: brand, a 7-section site with the real menu, slot-based bookings with capacity limits and a panel where the front desk confirms tables and the restaurant edits prices, photos and sold-out dishes.",
       "status": "Live"
+    },
+    "ghostbooking": {
+      "kind": "Booking SaaS",
+      "summary": "Case study for a fictional multi-business booking SaaS: brand, an availability engine with no double bookings, per-business isolation with RLS, six roles, four plans, public booking pages and a panel with calendar and front desk.",
+      "status": "Live"
+    },
+    "museo-casa-amado-nervo": {
+      "kind": "Bilingual cultural guide",
+      "summary": "Team project: an independent cultural guide to the poet's birthplace in Tepic, with 30 pages in Spanish and English covering the four rooms, a timeline, works with poem excerpts, a gallery, a video tour and visit planning.",
+      "status": "Live"
     }
   },
   "packages": [
