@@ -166,27 +166,6 @@
       "status": "En línea",
       "demo": true,
       "image": "/portafolio/monster-burger.png"
-    },
-    {
-      "slug": "museo-casa-amado-nervo",
-      "name": "Museo Casa Amado Nervo",
-      "kind": "Guía cultural bilingüe",
-      "summary": "Proyecto en equipo: guía cultural independiente sobre la casa natal del poeta en Tepic, con 30 páginas en español e inglés, las cuatro salas, línea del tiempo, obras con fragmentos de poemas, galería, recorrido en video y cómo planear la visita.",
-      "highlights": [
-        "Sitio estático bilingüe ES/EN, sin servidor ni instalación",
-        "Recorrido en video, quiz y pasaporte de salas",
-        "Trabajo colaborativo con el equipo del proyecto"
-      ],
-      "stack": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "i18n"
-      ],
-      "url": "/portafolio/museo-casa-amado-nervo/index.html",
-      "status": "En línea",
-      "collab": true,
-      "image": "/portafolio/museo-casa-amado-nervo.png"
     }
   ],
   "packages": [
